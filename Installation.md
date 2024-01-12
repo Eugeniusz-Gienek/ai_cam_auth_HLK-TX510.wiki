@@ -32,6 +32,7 @@
 ![Result](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/3abec71558852439275f95ca687f49c0a3d55702/.github/HLK-TX510-ESP32-C3-SUPER-MINI.jpg)
 ...and installed in place:
 ![Installation](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/18ae18c19381022e21c1a484245f2339247ebc52/.github/working-result-view.png)
+[Video](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/54c4cf300a43aff0c5a624b175c40b5c5af88e06/.github/auth_demo_speed.mp4)
 
 # Software
 1. Clone repo to some directory (for example `/opt/ai_auth`) and cd into it
