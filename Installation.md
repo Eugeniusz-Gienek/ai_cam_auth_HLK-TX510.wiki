@@ -7,7 +7,9 @@
 * a bunch of wires
 * USB-A cable to be cut (with data pins! not only power!)
 * patience
-2. ...
+2. Connect according to schematics (TBR)
+3. Result looks like this (yes, I know - PERFECTLY messy):
+![Result](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/3abec71558852439275f95ca687f49c0a3d55702/.github/HLK-TX510-ESP32-C3-SUPER-MINI.jpg)
 
 # Software
 1. Clone repo to some directory (for example `/opt/ai_auth`) and cd into it
