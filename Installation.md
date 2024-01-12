@@ -1,7 +1,15 @@
-# Hardware:
-TBR
+# Hardware
+1. Requirements:
+* HLK-TX510 test suit (HLK-TX510 demo board, HLK-TX510_2.8_KIT_V1.1 - whatever it is called nowadays) - can be bought for example [from manufacturer website](https://www.hlktech.net/index.php?id=1199)
+* ESP32 (in my case it is ESP32-C3 super mini - pinout [for example here](https://forum.arduino.cc/t/esp32-c3-supermini-pinout/1189850))
+* RS232 to TTL Converter Module (like [this](https://www.seeedstudio.com/RS232-to-TTL-Converter-Module-p-1684.html))
+* USB to RS232 dongle (for example [Digitus DA-70156](https://www.tme.eu/en/details/da-70156/kable-i-adaptery-komputerowe/digitus/))
+* a bunch of wires
+* USB-A cable to be cut (with data pins! not only power!)
+* patience
+2. ...
 
-# Software:
+# Software
 1. Clone repo to some directory (for example `/opt/ai_auth`) and cd into it
 2. Verify if you have python and python-venv packages installed in the system. Check if there is git installed as well.
 3. run `sudo install_cam_auth.sh` file. Wait until it does its thing. Yes, we have to have it from root.
