@@ -66,4 +66,4 @@ session     required    pam_unix.so
 # BIG THANK YOU
 * [These guys](https://www.reddit.com/r/linuxquestions/comments/16rngtt/can_we_write_pam_module_in_bash_does_my_project/)
 * [This guy](https://blakadder.com/hlk-tx510/)
-* [this guy](https://www.youtube.com/watch?v=8hKpQvw1nNw)
+* [This guy](https://www.youtube.com/watch?v=8hKpQvw1nNw)
