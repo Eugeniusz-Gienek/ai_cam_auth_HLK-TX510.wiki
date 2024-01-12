@@ -6,9 +6,29 @@
 * USB to RS232 dongle (for example [Digitus DA-70156](https://www.tme.eu/en/details/da-70156/kable-i-adaptery-komputerowe/digitus/))
 * a bunch of wires
 * USB-A cable to be cut (with data pins! not only power!)
+* USB-A male-to-male dongle
+* USB-A port
+* USB-C (male) to USB-A (female) dongle
+* (optional) passive USB switch
 * patience
-2. Connect according to schematics (TBR)
-3. Result looks like this (yes, I know - PERFECTLY messy):
+2. Connect according to schematics:
+* HLK-TX510:
+  * Bottom right group of pins. Counting from bottom - 4th pin to pin 21, 5th - to pin 20; in this group of pins 5v to 5V from USB cable (the cut one mentioned before) and ground to the USB cable's ground.
+* ESP32-C3
+  * pin 9 to TX of RS232 board
+  * pin 10 to RX of RS232 board
+  * Pins 5V and ground - to the accordingly 5V and ground pins of RS232
+* USB-C to USB-A dongle connected to:
+  * USB-C to ESP32
+  * USB-A (female) - to USB-A male-to-male dongle
+  * other part of USB-A male-to-male dongle - to USB-A port (separate, with exposed pins)
+* USB-A port
+  * 5V and ground - to cut-cable USB-A
+  * data pins - to the data pins of USB-A cut-cable
+
+3. It is beneficial to introduce a small passive USB swich, 'cause we have basically 2 USB-A male connectors to connect to our PC.
+
+4. Result looks like this (yes, I know - PERFECTLY messy):
 ![Result](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/3abec71558852439275f95ca687f49c0a3d55702/.github/HLK-TX510-ESP32-C3-SUPER-MINI.jpg)
 
 # Software
