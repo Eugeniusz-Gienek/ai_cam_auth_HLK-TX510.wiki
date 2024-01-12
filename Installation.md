@@ -67,3 +67,6 @@ session     required    pam_unix.so
 * [These guys](https://www.reddit.com/r/linuxquestions/comments/16rngtt/can_we_write_pam_module_in_bash_does_my_project/)
 * [This guy](https://blakadder.com/hlk-tx510/)
 * [This guy](https://www.youtube.com/watch?v=8hKpQvw1nNw)
+
+# Known issues
+* in my case at least when plugging in the USB switch the ttyACM0 dev appears OK but ttyUSB0 - doesn't, until I re-plug USB-RS232 dongle. Minor issue - maybe HW related, but still.
