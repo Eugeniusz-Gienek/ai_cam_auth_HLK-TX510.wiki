@@ -61,7 +61,8 @@ session     required    pam_limits.so
 session     required    pam_env.so                                                                                                                         
 session     required    pam_unix.so
 ```
-7. Basically the software part is done.
+7. Upload `esp32_code.py` to ESP32 as main.py file.
+8. Basically the software part is done.
 
 # BIG THANK YOU
 * [These guys](https://www.reddit.com/r/linuxquestions/comments/16rngtt/can_we_write_pam_module_in_bash_does_my_project/)
