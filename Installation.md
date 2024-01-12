@@ -61,7 +61,7 @@ session     required    pam_limits.so
 session     required    pam_env.so                                                                                                                         
 session     required    pam_unix.so
 ```
-7. Upload `esp32_code.py` to ESP32 as main.py file.
+7. Upload `esp32_code.py` to ESP32 as main.py file. Optionally create board_config.py file on ESP32 with the variables you'd like to set.
 8. Basically the software part is done.
 
 # BIG THANK YOU
