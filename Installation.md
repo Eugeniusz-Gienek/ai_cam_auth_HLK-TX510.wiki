@@ -25,6 +25,7 @@
 * USB-A port
   * 5V and ground - to cut-cable USB-A
   * data pins - to the data pins of USB-A cut-cable
+* Schematics: ![Schematics](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/a261eaeb50e7b2ec7f7017d3c84c3eb3419dda67/.github/scheme_hlk-tx510.png)
 
 3. It is beneficial to introduce a small passive USB swich, 'cause we have basically 2 USB-A male connectors to connect to our PC.
 
