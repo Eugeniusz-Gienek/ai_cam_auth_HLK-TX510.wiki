@@ -70,7 +70,8 @@ session     required    pam_unix.so
 ```
 7. Upload `esp32_code.py` to ESP32 as main.py file. Optionally create board_config.py file on ESP32 with the variables you'd like to set.
 8. upload `users_list.py` to ESP32 as `users_list.py` file. Adjust if needed. Well, firstly definitely copy `esp32_users_list.py.examply` to `users_list.py` file and adjust to your needs.
-9. Basically the software part is done.
+9. copy `config.ini.example` to `config.ini` file and adjust to your needs.
+10. Basically the software part is done.
 
 # BIG THANK YOU
 * [These guys](https://www.reddit.com/r/linuxquestions/comments/16rngtt/can_we_write_pam_module_in_bash_does_my_project/)
