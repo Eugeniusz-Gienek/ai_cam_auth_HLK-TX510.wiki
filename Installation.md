@@ -51,11 +51,16 @@ Easy, right?
 
 5. Reload udev rules: `sudo udevadm control --reload-rules`
 6. edit `/etc/pam.d/system-auth` file. Add at the beginning (!) the following line:
-`auth        sufficient  pam_exec.so seteuid /opt/ai_auth/ai_cam_auth.sh`
+`auth        sufficient  pam_exec.so seteuid /usr/bin/sudo /opt/ai_auth/ai_cam_auth.sh`
 (definitely adjust path to the file if different)
+It is assumed that:
+* user trying to log in is able to use sudo
+* sudo is installed
+* in `sudo visudo` you have added script to non-password execution like this: `ALL ALL=(root) NOPASSWD: /opt/ai_auth/ai_cam_auth.sh`
+
 so the file will look like this (mine as example):
 ```
-auth        sufficient  pam_exec.so seteuid /opt/ai_auth/ai_cam_auth.sh                                                                                    
+auth        sufficient  pam_exec.so seteuid /usr/bin/sudo /opt/ai_auth/ai_cam_auth.sh                                                                                    
 auth        required    pam_env.so                                                                                                                         
 auth        requisite   pam_faillock.so preauth                                                                                                            
 auth            [success=1 default=ignore]	   pam_unix.so nullok  try_first_pass                                                                         
