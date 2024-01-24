@@ -29,7 +29,7 @@
 
 3. It is beneficial to introduce a small passive USB swich, 'cause we have basically 2 USB-A male connectors to connect to our PC.
 
-4. Result looks like this (yes, I know - PERFECTLY messy):
+4. Result draft looks like this (yes, I know - PERFECTLY messy):
 ![Result](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/3abec71558852439275f95ca687f49c0a3d55702/.github/HLK-TX510-ESP32-C3-SUPER-MINI.jpg)
 ...and installed in place:
 ![Installation](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/18ae18c19381022e21c1a484245f2339247ebc52/.github/working-result-view.png)
@@ -37,6 +37,11 @@
 https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/assets/5231798/4ab42ea6-568a-49e3-ba63-ad3857cbeab7
 
 5. You can 3D print a shell for the device: [model](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/tree/main/ShellFor3Dprint) is attached.
+![Shell photo 1](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/main/.github/Shell1.png)
+
+![Shell photo 2](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/main/.github/Shell2.png)
+
+![Shell photo 3](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/blob/main/.github/Shell3.png)
 
 
 # Software
