@@ -36,6 +36,7 @@
 
 https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/assets/5231798/4ab42ea6-568a-49e3-ba63-ad3857cbeab7
 
+5. You can 3D print a shell for the device: [model](https://github.com/Eugeniusz-Gienek/ai_cam_auth_HLK-TX510/tree/main/ShellFor3Dprint) is attached.
 
 
 # Software
